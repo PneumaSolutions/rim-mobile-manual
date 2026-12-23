@@ -1,4 +1,4 @@
-﻿import { defineConfig } from "astro/config"
+import { defineConfig } from "astro/config"
 
 import mdx from "@astrojs/mdx"
 import preact from "@astrojs/preact"
