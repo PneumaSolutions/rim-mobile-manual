@@ -11,36 +11,37 @@ A few things will happen immediately after the connection is established.
 
 <IOS>
 
-- The remote control window for the session will appear.
-- You will be informed about the status of the running screen reader, or lack thereof, on the client's machine.
-- If the client is running a screen reader, a toast notification informing the user that the remote session has begun will provide instant confirmation that the user's system audio is working.
-- A Mac target will pop up the keyboard setup assistant if this is the first time a controller has connected to it.
-    - This is for the Karabiner virtual keyboard, which listens to keyboard commands sent to it by a controller.
-    - As such, you will want to walk the target computer through the setup assistant, because it will be listening for remote keyboard presses in the identification process, not the Mac's own keyboard.
-- Last but not least, all keyboard and mouse input will immediately be directed to the target computer. To direct control back to your machine, do either of the following:
-    - Tap the "Session menu" button.
-    - Switch away from the app.
+* The remote control window for the session will appear.
+* You will be informed about the status of the running screen reader, or lack thereof, on the client's machine.
+*- If the client is running a screen reader, a toast notification informing the user that the remote session has begun will provide instant confirmation that the user's system audio is working.
+* A Mac target will pop up the keyboard setup assistant if this is the first time a controller has connected to it.
+    * This is for the Karabiner virtual keyboard, which listens to keyboard commands sent to it by a controller.
+    * As such, you will want to walk the target computer through the setup assistant, because it will be listening for remote keyboard presses in the identification process, not the Mac's own keyboard.
+* Last but not least, all keyboard and mouse input will immediately be directed to the target computer. To direct control back to your machine, do either of the following:
+    * Tap the "Session menu" button.
+    * Switch away from the app.
 
 </IOS>
 
 <Android>
 
-- The remote control window for the session will appear.
-- You will be informed about the status of the running screen reader, or lack thereof, on the client's machine.
-- If the client is running a screen reader, a toast notification informing the user that the remote session has begun will provide instant confirmation that the user's system audio is working.
-- A Mac target will pop up the keyboard setup assistant if this is the first time a controller has connected to it.
-    - This is for the Karabiner virtual keyboard, which listens to keyboard commands sent to it by a controller.
-    - As such, you will want to walk the target computer through the setup assistant, because it will be listening for remote keyboard presses in the identification process, not the Mac's own keyboard.
-- Last but not least, all keyboard and mouse input will immediately be directed to the target computer. To direct control back to your machine, do any of the following:
-    - Tap the "Session menu" button.
-    - Press Windows+Shift+Backspace.
-    - Switch away from the app.
+* The remote control window for the session will appear.
+* You will be informed about the status of the running screen reader, or lack thereof, on the client's machine.
+* If the client is running a screen reader, a toast notification informing the user that the remote session has begun will provide instant confirmation that the user's system audio is working.
+* A Mac target will pop up the keyboard setup assistant if this is the first time a controller has connected to it.
+    * This is for the Karabiner virtual keyboard, which listens to keyboard commands sent to it by a controller.
+    * As such, you will want to walk the target computer through the setup assistant, because it will be listening for remote keyboard presses in the identification process, not the Mac's own keyboard.
+* Last but not least, all keyboard and mouse input will immediately be directed to the target computer. To direct control back to your machine, do any of the following:
+    * Tap the "Session menu" button.
+    * Press Windows+Shift+Backspace.
+    * Switch away from the app.
 
 
 
 </Android>
 
 ### Remote Control Zone
+
 <IOS>
 
 At this point, you're all set to perform whatever tasks need doing on the client side. Should you need to switch back to controlling your own machine, either bring up the session menu, or switch away from the app. You will be taken back to your machine until you switch back into the app or leave the session menu. When you go back into the session window, keyboard input will once again be directed to the client computer.
@@ -65,13 +66,13 @@ A physical keyboard is the most effective way to control a remote computer from 
 
 <IOS>
 
-Remote Incident Manager does not require that any specific changes be made within iOS in order to control a remote computer via the keyboard. It will be possible to perform a lot of computer functions without difficulty. However, please keep the following things in mind:
+Remote Incident Manager does not require that any specific changes be made within iOS in order to control a remote computer via the keyboard. It will be possible to perform most computer functions without difficulty. However, please keep the following things in mind:
 
-- Notes for VoiceOver users:
-    - At a minimum, it is crucial to disable all forms of Quick Nav. With Quick Nav on, arrow keys will not reach the target machine.
-    - Ensure that your VoiceOver modifier key is not set to caps lock. Screen reader commands will not be sent to the target computer if there is a modifier conflict.
-    - If you need to use a key command that will unavoidably conflict with VoiceOver, we recommend temporarily disabling VoiceOver in order to execute that command.
-- Depending on the make and model of your keyboard, certain keys may perform iOS-specific functions that may prevent their use within Remote Incident Manager. Consult the manual that came with your keyboard for further information concerning this should you encounter issues.
+* Notes for VoiceOver users:
+    * At a minimum, it is crucial to disable all forms of Quick Nav. With Quick Nav on, arrow keys will not reach the target machine.
+    * Ensure that your VoiceOver modifier key is not set to caps lock. Screen reader commands will not be sent to the target computer if there is a modifier conflict.
+    * If you need to use a key command that will unavoidably conflict with VoiceOver, we recommend temporarily disabling VoiceOver in order to execute that command.
+* Depending on the make and model of your keyboard, certain keys may perform iOS-specific functions that may prevent their use within Remote Incident Manager. Consult the manual that came with your keyboard for further information concerning this should you encounter issues.
 
 If VoiceOver is on and a keyboard is connected, a warning screen will appear advising you of the usage limitations. You may disable this screen from appearing in the future should you not wish to be advised of this.
 
@@ -90,7 +91,8 @@ Please report any keyboard issues you encounter so that they can be investigated
 
 If a physical keyboard was connected when you first logged in to RIM, you were given the opportunity to enable the "RIM hardware keyboard" accessibility service. Enabling this service is highly encouraged, as it will allow all keys from a physical keyboard to reach the target computer while in a session.
 
-If you did not enable the service during the first-run experience, follow these steps to manually enable it:
+If you opted not to enable the service during the first-run experience, follow these steps to manually enable it:
+
 1. Tap the "Menu" button on the main screen.
 1. Once the menu appears, activate "Settings".
 1. Tap the "Capture Hardware Keyboard" toggle switch. This will take you to Android's accessibility settings.
@@ -111,8 +113,38 @@ In the absence of a keyboard, Remote Incident Manager has accessible methods for
 
 ##### Touch Keyboard
 
-The touch keyboard can be enabled or disabled through the session menu. The touch keyboard presents a wide variety of modifier keys, function keys, and general operating system functions. Modifier keys are sticky, meaning that activating one will toggle its state rather than sending a single key press.  
-The various operating system shortcuts will depend on the operating system of the target computer to which you are connected. For example, an Alt+F4 shortcut will present itself during a session with a Windows target, whereas a session with a macOS target will present a Command+Q shortcut.
+The touch keyboard presents a wide variety of modifier keys, function keys, and general operating system functions. Modifier keys are sticky, meaning that activating one will toggle its state rather than sending a single key press.  
+To activate the touch keyboard, open the session menu and select the "Touch Keyboard" option.
+
+###### Layout
+
+The touch keyboard is divided into sections that can be expanded, collapsed, or rearranged at will. These include:
+
+* Shortcuts: Contains any custom shortcuts that you've created.
+    * This section cannot be expanded until at least one shortcut has been created.
+* Basic Keys: Basic navigation functions (Tab, Enter, Escape, Backspace, etc.).
+* Navigation Keys: Arrow keys and the sixpack are presented in this section.
+* Function Keys: F1 through F12 are presented here.
+* Text Input: Presents a text input for sending text to the computer.
+    * Pressing Enter sends the entered commands to the computer.
+    * The Shortcuts section will present itself while the text input is displayed. This can be useful for situations where you need to activate a shortcut on the target machine before or after typing text.
+* System Commands: Presents various operating system-specific actions.
+    * The resulting actions stemming from the various operating system shortcuts will depend on the operating system of the target computer to which you are connected. For example, the "Close Window" shortcut will press Alt+F4 during a session with a Windows target, whereas the same "Close Window" shortcut will press Command+Q during a session with a macOS target. RIM automatically determines the proper behavior.
+* Numpad: A complete number pad with a Num Lock toggle.
+
+Each section can be reordered to suit your preference.
+
+###### Custom Combination
+
+Activating the "Custom Combination" button allows you to create a keyboard you can execute or save as a shortcut.
+
+The "Modifiers" section is where you can choose the modifier (or modifiers) you wish to be included in the shortcut. Modifiers are presented as toggle switches. Simply check the ones you wish to be included.
+
+The "Key" section is where you can select the key that will finish out the shortcut. Nearly every key that isn't a modifier is here for the taking, including alphanumeric characters, navigation keys, and function keys.
+
+Unlike the "Modifiers" section, activating any of the key elements selects the key, rather than toggling it.
+
+Once you've finished building the shortcut, you can either send it to the target right away or save it for later use.
 
 <IOS>
 
@@ -130,10 +162,6 @@ Three-Finger Swipe Right | Right Arrow
 Two-Finger Double Tap | Mute the Target Computer's Audio
 
 </IOS>
-
-##### Sending Text to the Target
-
-If you need to type a large string of text to the target computer, activate the "Send Text to Target" option off the session menu. This will present a text field wherein you can type your text, then dismiss the field to send it to the target computer.
 
 ##### Mouse Control
 
@@ -154,8 +182,7 @@ The middle portion of the remote session screen will act as a mouse or trackpad.
 As mentioned earlier, accessing the session menu directs you back to your mobile device. There are a number of options in this menu. They include:  
 <IOS>
 
-- Show Touch Keyboard: This toggle controls whether the touch keyboard and gesture-based control are enabled.
-- Send Text to Target: This option allows you to type a string of text to the target using your preferred screen-based input method.
+- Touch Keyboard: This option opens the screen featuring the touch keyboard and enabling gesture-based control.
 - Gesture Actions: This option opens the gesture customization screen.
 - Open Chat: Opens the text chat for a given session.
     - Note that this option additionally appears in the target-side session menu.
@@ -186,10 +213,10 @@ As mentioned earlier, accessing the session menu directs you back to your mobile
     - Remember that this option is available to both sides of the session.
 
 </IOS>  
+
 <Android>
 
-- Show Touch Keyboard: This toggle controls whether the touch keyboard is enabled.
-- Send Text to Target: This option allows you to type a string of text to the target using your preferred screen-based input method.
+- Touch Keyboard: This option opens the screen featuring the touch keyboard and enabling gesture-based control.
 - Open Chat: Opens the text chat for a given session.
     - Note that this option additionally appears in the target-side session menu.
 - Transfer File from Target: Allows you to receive a file from the target computer.
@@ -279,12 +306,17 @@ When a file is copied to the clipboard on the target computer, your mobile devic
 ### Remote Accessibility Module
 
 Whether you're assisting a user who doesn't use a screen reader, or you're diagnosing an issue with a malfunctioning screen reader, RIM is fully prepared to come to your aid. The Remote Accessibility Module will allow you to independently use a computer that is not currently running a screen reader. You will hear the target computer as if a screen reader were present, while avoiding the need to run an actual screen reader on the target computer.  
+
 <IOS>
+
 If your device is running VoiceOver while initiating a session with a remote computer that is not presently running a screen reader, the Remote Accessibility Module will automatically engage when the connection is established. Alternatively, you may enable the Remote Accessibility Module manually by activating the "Start Remote Accessibility" option off the session menu.
+
 </IOS>
 
 <Android>
+
 If your device is running TalkBack or BackTalk while initiating a session with a remote computer that is not presently running a screen reader, the Remote Accessibility Module will automatically engage when the connection is established. Alternatively, you may enable the Remote Accessibility Module manually by activating the "Start Remote Accessibility" option off the session menu.
+
 </Android>
 
 ### Rebooting and Reconnecting
@@ -302,9 +334,12 @@ There are a few ways to configure machines for unattended access.
 1. Bring up the session menu.
 1. Select "Request Unattended or Prompted Access."
 1. You will be asked what kind of connection you want to configure. Your options are:
-    1. Unattended: Allows sessions to be initiated without any intervention whatsoever from the end user.
     1. Prompted: This configuration presents the user with a prompt informing them that you are connecting to their machine. They will need to press Windows+Shift+Y on Windows, or Option+Shift+Y on macOS, should they wish to accept the connection.
+    1. Unattended: Allows sessions to be initiated without any intervention whatsoever from the end user.
 1. You will be asked to give this machine a name. Enter a personal name for the machine, or, if applicable, the machine ID as it appears in your workgroup.
+1. If you are part of an organization or your account is otherwise equipped with target group capability, you will be asked to assign this machine to a target group.
+    * If you select the default target group, RIM will present an extra confirmation dialog before initiating the request.
+    * You will not be asked to select a group if the default group is disabled and your organization only contains one group.
 1. Activate "Send Request" or press Enter.
 1. On the client machine, a dialogue pops up asking the user if they agree to their computer being set up for the access you requested. If they answer yes, then you will get a prompt informing you that the access has been approved.  
 
@@ -322,9 +357,13 @@ Should you wish to register one of your own machines for unattended access, you 
 1. Enter your email, then click next.
 1. Wait for the two-factor login code to arrive, enter it, then you should be logged in.
 1. You will be asked what type of access you would like configured for this machine. Your options are:
-    1. Unattended: Allows sessions to be initiated without any intervention whatsoever from the end user. This option is useful for configuring access to your home computer while on the go.
     1. Prompted: This configuration presents the user with a prompt informing them that you are connecting to their machine.
-1. Give the machine a name, then activate the "Add Machine" button.
+    1. Unattended: Allows sessions to be initiated without any intervention whatsoever from the end user. This option is useful for configuring access to your home computer while on the go.
+1. Give the machine a name.
+1. If you are part of an organization or your account is otherwise equipped with target group capability, you will be asked to assign this machine to a target group.
+    * If you select the default target group, RIM will present an extra confirmation dialog before initiating the request.
+    * You will not be asked to select a group if the default group is disabled and your organization only contains one
+1. Activate the "Add Machine" button.
 1. The machine will be registered to your account, which will allow any controller machines logged into your RIM account to connect to this machine.
 
 ##### Note for Personal Unattended Account Holders
